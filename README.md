@@ -62,7 +62,7 @@ I'm a software engineer based in Hyderabad, India. I build AI agents and the bac
 # 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats.svg" width="100%" alt="My contributions, streaks and stars, with my past year of contributions drawn as a city skyline" />
+  <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats.svg?v=2" width="100%" alt="My contributions, streaks and stars, with my past year of contributions drawn as a city skyline" />
 </p>
 
 ### ✍️ Dev Quote  
