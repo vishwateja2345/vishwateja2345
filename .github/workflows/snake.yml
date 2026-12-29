@@ -1,0 +1,33 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#7a57db&color_dots=#ebedf0,#b9e6ea,#6fd3da,#33c2cc,#1b8a93
+            dist/snake-dark.svg?color_snake=#ea4884&color_dots=#161a31,#1d4a5c,#23788a,#33c2cc,#8ff0f5
+      - name: Publish to the output branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir publish && cp dist/*.svg publish/ && cd publish
+          git init -q -b output
+          git add .
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Update snake"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
