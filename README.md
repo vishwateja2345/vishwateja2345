@@ -16,17 +16,6 @@ Hi 👋, I'm Vishwa Teja
 - 🌐 Check out my portfolio: https://www.vishwateja.online/
 
 
-## 🏅 Certifications  
-
-<p align="center">
-  <a href="https://www.vishwateja.online/#certifications">
-    <img src="assets/certifications.svg" width="100%" alt="Scrolling strip of my Microsoft, ServiceNow and Oracle certification badges" />
-  </a>
-</p>
-<p align="center">
-  <b>Verify:</b> <a href="https://learn.microsoft.com/api/credentials/share/en-gb/VishwatejaGangishetty-7221/DF6D32BCB6A9C2CC">AZ-900</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/VishwatejaGangishetty-7221/26DDAAEC52B4EDA6">AI-200</a> · <a href="https://www.credly.com/badges/4a9398a4-65a8-4bc1-9c6f-62d29809a8df/linked_in_profile">CSA</a> · <a href="https://www.credly.com/badges/69337783-c86b-408f-a366-3f6026fddf2e/linked_in_profile">CAD</a> · <a href="https://www.credly.com/badges/8c2d7851-32bb-432e-a416-45d6183bff11/linked_in_profile">CIS-DF</a> · <a href="https://www.credly.com/badges/faabbf7e-b770-46fd-a6fa-45c2d95d29d5/linked_in_profile">CIS-ITSM</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=932E433E8F6808115D8469709C12D686C165FA5F319D908619F956002C0261E6">OCI Foundations</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=ED38F0B156F67CD7151407B2A8334883DD3C9877A86202DD7A08E9A365286ACA">OCI AI Foundations</a>
-</p>
-
 ## 💻 Languages and Tools  
 
 ### 🤖 AI / ML  
@@ -71,6 +60,17 @@ Hi 👋, I'm Vishwa Teja
   <a href="https://linkedin.com/in/vishwateja2345">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white">
   </a>
+</p>
+
+## 🏅 Certifications  
+
+<p align="center">
+  <a href="https://www.vishwateja.online/#certifications">
+    <img src="assets/certifications.svg" width="100%" alt="Scrolling strip of my Microsoft, ServiceNow and Oracle certification badges" />
+  </a>
+</p>
+<p align="center">
+  <b>Verify:</b> <a href="https://learn.microsoft.com/api/credentials/share/en-gb/VishwatejaGangishetty-7221/DF6D32BCB6A9C2CC">AZ-900</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/VishwatejaGangishetty-7221/26DDAAEC52B4EDA6">AI-200</a> · <a href="https://www.credly.com/badges/4a9398a4-65a8-4bc1-9c6f-62d29809a8df/linked_in_profile">CSA</a> · <a href="https://www.credly.com/badges/69337783-c86b-408f-a366-3f6026fddf2e/linked_in_profile">CAD</a> · <a href="https://www.credly.com/badges/8c2d7851-32bb-432e-a416-45d6183bff11/linked_in_profile">CIS-DF</a> · <a href="https://www.credly.com/badges/faabbf7e-b770-46fd-a6fa-45c2d95d29d5/linked_in_profile">CIS-ITSM</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=932E433E8F6808115D8469709C12D686C165FA5F319D908619F956002C0261E6">OCI Foundations</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=ED38F0B156F67CD7151407B2A8334883DD3C9877A86202DD7A08E9A365286ACA">OCI AI Foundations</a>
 </p>
 
 ---
