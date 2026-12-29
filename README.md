@@ -5,6 +5,7 @@ Hi 👋, I'm Vishwa Teja
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Cloud+Engineer;AI+Agent+Builder;Always+Learning+New+Things" />
 </p>
+
 ---
 
 # 💫 About Me  
@@ -14,9 +15,19 @@ Hi 👋, I'm Vishwa Teja
 - 💻 **Full-Stack Developer**  
 - 🔭 Working on *GenAI-powered Web Apps*  
 - 👯 Open to collab on *Generative AI & Cloud-native projects*
+- 🌐 Check out my portfolio: https://www.vishwateja.online/
 
-  🌐 Checkout my portfolio: https://www.vishwateja.online/
 
+## 🏅 Certifications  
+
+<p align="center">
+  <a href="https://www.vishwateja.online/#certifications">
+    <img src="assets/certifications.svg" width="100%" alt="Scrolling strip of my Microsoft, ServiceNow and Oracle certification badges" />
+  </a>
+</p>
+<p align="center">
+  <b>Verify:</b> <a href="https://learn.microsoft.com/api/credentials/share/en-gb/VishwatejaGangishetty-7221/DF6D32BCB6A9C2CC">AZ-900</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/VishwatejaGangishetty-7221/26DDAAEC52B4EDA6">AI-200</a> · <a href="https://www.credly.com/badges/4a9398a4-65a8-4bc1-9c6f-62d29809a8df/linked_in_profile">CSA</a> · <a href="https://www.credly.com/badges/69337783-c86b-408f-a366-3f6026fddf2e/linked_in_profile">CAD</a> · <a href="https://www.credly.com/badges/8c2d7851-32bb-432e-a416-45d6183bff11/linked_in_profile">CIS-DF</a> · <a href="https://www.credly.com/badges/faabbf7e-b770-46fd-a6fa-45c2d95d29d5/linked_in_profile">CIS-ITSM</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=932E433E8F6808115D8469709C12D686C165FA5F319D908619F956002C0261E6">OCI Foundations</a> · <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=ED38F0B156F67CD7151407B2A8334883DD3C9877A86202DD7A08E9A365286ACA">OCI AI Foundations</a>
+</p>
 
 ## 💻 Languages and Tools  
 
@@ -39,6 +50,7 @@ Hi 👋, I'm Vishwa Teja
 [![Design](https://skillicons.dev/icons?i=postman,vscode,ubuntu,windows)](https://skillicons.dev)  
 
 ---
+
 ## 🚀 Coding Profiles  
 
 <p align="center">
@@ -70,9 +82,9 @@ Hi 👋, I'm Vishwa Teja
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishwateja2345&theme=tokyonight" height="180" />
   <img src="https://streak-stats.demolab.com/?user=vishwateja2345&theme=tokyonight" height="180" />
 </p>
-
-
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishwateja2345&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+</p>
 
 ### ✍️ Dev Quote  
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
@@ -82,7 +94,10 @@ Hi 👋, I'm Vishwa Teja
 ## 🐍 Contributions  
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/snake-dark.svg" alt="snake animation dark mode" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
 </p>
 
 
