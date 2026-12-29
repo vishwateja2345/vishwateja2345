@@ -6,8 +6,6 @@ Hi 👋, I'm Vishwa Teja
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Cloud+Engineer;AI+Agent+Builder;Always+Learning+New+Things" />
 </p>
 
----
-
 # 💫 About Me  
 
 - 🤖 **AI & ML Enthusiast**  
