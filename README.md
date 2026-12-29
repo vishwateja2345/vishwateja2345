@@ -10,12 +10,13 @@ Hi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋" /> I'm Vis
 
 <img align="right" src="assets/cat-coding.svg" width="31%" alt="Animated black cat in sunglasses, coding" />
 
-- 🤖 **AI & ML Enthusiast**  
-- ☁️ **Cloud & DevOps Explorer**  
-- 💻 **Full-Stack Developer**  
-- 🔭 Working on *GenAI-powered Web Apps*  
-- 👯 Open to collab on *Generative AI & Cloud-native projects*
-- 🌐 Check out my portfolio: https://www.vishwateja.online/
+I like building AI agents, and the backends that keep them running.
+
+- 🏦 Built an agent with my team that answers banking questions in **13 languages**: [try it](https://auraznt.duckdns.org/)
+- 🦀 Wrote my own **time-series database in Rust**: [Metronome](https://github.com/vishwateja2345/Metronome)
+- 🔌 Right now: connecting AI agents to real tools with **MCP** and **A2A**
+- 👯 Up for teaming up on **AI agents, backend or cloud** projects
+- 🌐 See more of my work: **[vishwateja.online](https://www.vishwateja.online/)**
 
 <br clear="right" />
 
