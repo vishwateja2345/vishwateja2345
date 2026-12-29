@@ -1,95 +1,68 @@
-<h1 align="center">
-Hi 👋, I'm Vishwa Teja
-</h1>
+<h1 align="center">Vishwateja Gangishetty</h1>
+
+<p align="center"><b>Software Engineer | Backend, Distributed Systems and AI Agents</b><br>Hyderabad, India</p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Cloud+Engineer;Open+Source+Contributor;Always+Learning+New+Things" />
+  <a href="https://www.vishwateja.online/"><img src="https://img.shields.io/badge/Portfolio-1A4F8B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vishwateja2345"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
----
 
-# 💫 About Me  
+I build backend systems and AI agents in Python, Rust, Java, and Go, and I'm certified across ServiceNow, Microsoft Azure, and Oracle Cloud.
 
-- 🤖 **AI & ML Enthusiast**  
-- ☁️ **Cloud & DevOps Explorer**  
-- 💻 **Full-Stack Developer**  
-- 🔭 Working on *GenAI-powered Web Apps*  
-- 👯 Open to collab on *Generative AI & Cloud-native projects*
+## Experience
 
-  🌐 Checkout my portfolio: https://portfolio-vishwateja2345.vercel.app/
+**Software Engineering Intern, Eli Lilly and Company** (Jul 2026 – Present)
 
+- Built an MCP server that connects Claude to ServiceNow, and worked on Agent2Agent (A2A) integration with ServiceNow AI agents.
+- Built and tested custom Now Assist AI agents with the Fluent SDK and Glide APIs.
+- Worked on ServiceNow AI Control Tower (AICT), the central hub for managing AI agents and tracking their usage and productivity.
+- Contributed to the FastAPI backend of an AI-powered platform for proactive incident detection.
 
-## 💻 Languages and Tools  
+## Projects
 
-### 🤖 AI / ML  
-[![AI/ML](https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,pandas,numpy)](https://skillicons.dev)  
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[Metronome](https://github.com/vishwateja2345/Metronome)** | Prometheus-compatible time-series database that ingests 5M+ samples/s over HTTP, with a crash-safe write-ahead log | Rust, Tokio, Axum |
+| **[OREON](https://github.com/vishwateja2345/oreon-tata-AI-hackathon)** ([demo](https://oreon.vercel.app)) | Six-agent maintenance platform that diagnoses faults and recommends fixes across simulated assets | LangGraph, FastAPI, React |
+| **AU Retrieval Agent** | Banking assistant that answers by text or voice in 13 languages, with cited sources (team of four) | FastAPI, PostgreSQL, AWS |
+| **[FlagDeck](https://github.com/vishwateja2345/LaunchDarkly-inspired-Feature-Control-App)** | Feature flag platform with targeted rollouts, an approval workflow, and one-click rollback | Java 21, Spring Boot, React |
+| **[GraphLens AI](https://github.com/vishwateja2345/GraphQuery)** ([demo](https://dodge-wheat-eight.vercel.app/)) | Turns natural-language questions into PostgreSQL queries and shows the results as interactive graphs | FastAPI, Groq, React Flow |
+| **[Connectfy](https://github.com/vishwateja2345/connectfy)** ([demo](https://connectfy-fty3.onrender.com/)) | Language-exchange app with real-time chat and group video calls ![GitHub stars](https://img.shields.io/github/stars/vishwateja2345/connectfy?style=flat&label=stars) | Express, MongoDB, Stream |
 
-### 🌐 Frontend  
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,bootstrap,next)](https://skillicons.dev)  
+## Skills
 
-### ⚙️ Backend  
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi,django,postman)](https://skillicons.dev)  
+<p>
+  <img src="https://skillicons.dev/icons?i=python,rust,java,go,ts,js,spring,fastapi,nodejs,react,kafka&perline=11" alt="Python, Rust, Java, Go, TypeScript, JavaScript, Spring Boot, FastAPI, Node.js, React, Kafka"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,azure,aws,docker,githubactions,linux,prometheus,grafana&perline=11" alt="PostgreSQL, MongoDB, Redis, MySQL, Azure, AWS, Docker, GitHub Actions, Linux, Prometheus, Grafana">
+</p>
 
-### 🗄️ Database  
-[![Database](https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,redis)](https://skillicons.dev)  
+**AI and agents:** RAG, Model Context Protocol (MCP), Agent2Agent (A2A), Claude, LangChain, LangGraph<br>
+**ServiceNow:** ITSM, CMDB, CSDM, Now Assist AI Agents, AI Agent Studio, AI Control Tower, Fluent SDK, Glide APIs
 
-### ☁️ Cloud & DevOps  
-[![DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,git,github,linux)](https://skillicons.dev)  
-
-### 🎨 Design & Tools  
-[![Design](https://skillicons.dev/icons?i=postman,vscode,ubuntu,windows)](https://skillicons.dev)  
-
----
-## 🚀 Coding Profiles  
+## Professional Certifications
 
 <p align="center">
-  <a href="https://leetcode.com/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-  </a>
-  <a href="https://www.codechef.com/users/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-%235B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
-  <a href="https://www.hackerrank.com/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/vishwateja2345/profile" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-%2300C853?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-  </a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-gb/VishwatejaGangishetty-7221/DF6D32BCB6A9C2CC"><img src="assets/badges/az-900.svg" height="90" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" title="Azure Fundamentals (AZ-900)"></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/VishwatejaGangishetty-7221/26DDAAEC52B4EDA6"><img src="assets/badges/ai-200.svg" height="90" alt="Microsoft Certified: Azure AI Cloud Developer Associate (AI-200)" title="Azure AI Cloud Developer Associate (AI-200)"></a>
+  <a href="https://www.credly.com/badges/4a9398a4-65a8-4bc1-9c6f-62d29809a8df/linked_in_profile"><img src="assets/badges/csa.png" height="90" alt="ServiceNow Certified System Administrator (CSA)" title="ServiceNow Certified System Administrator (CSA)"></a>
+  <a href="https://www.credly.com/badges/69337783-c86b-408f-a366-3f6026fddf2e/linked_in_profile"><img src="assets/badges/cad.png" height="90" alt="ServiceNow Certified Application Developer (CAD)" title="ServiceNow Certified Application Developer (CAD)"></a>
+  <a href="https://www.credly.com/badges/8c2d7851-32bb-432e-a416-45d6183bff11/linked_in_profile"><img src="assets/badges/cis-df.png" height="90" alt="ServiceNow Certified Implementation Specialist – Data Foundations (CIS-DF)" title="ServiceNow CIS – Data Foundations (CIS-DF)"></a>
+  <a href="https://www.credly.com/badges/faabbf7e-b770-46fd-a6fa-45c2d95d29d5/linked_in_profile"><img src="assets/badges/cis-itsm.png" height="90" alt="ServiceNow Certified Implementation Specialist – IT Service Management (CIS-ITSM)" title="ServiceNow CIS – IT Service Management (CIS-ITSM)"></a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=932E433E8F6808115D8469709C12D686C165FA5F319D908619F956002C0261E6"><img src="assets/badges/oci-foundations.png" height="90" alt="Oracle Cloud Infrastructure 2025 Certified Foundations Associate" title="OCI 2025 Certified Foundations Associate"></a>
+  <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=ED38F0B156F67CD7151407B2A8334883DD3C9877A86202DD7A08E9A365286ACA"><img src="assets/badges/oci-ai.png" height="90" alt="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate" title="OCI 2025 Certified AI Foundations Associate"></a>
 </p>
 
-## 🌐 Connect With Me  
-<p align="center">
-  <a href="https://linkedin.com/in/vishwateja2345">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white">
-  </a>
-</p>
+- [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-gb/VishwatejaGangishetty-7221/DF6D32BCB6A9C2CC)
+- [Microsoft Certified: Azure AI Cloud Developer Associate (AI-200)](https://learn.microsoft.com/api/credentials/share/en-us/VishwatejaGangishetty-7221/26DDAAEC52B4EDA6)
+- [ServiceNow Certified System Administrator (CSA)](https://www.credly.com/badges/4a9398a4-65a8-4bc1-9c6f-62d29809a8df/linked_in_profile)
+- [ServiceNow Certified Application Developer (CAD)](https://www.credly.com/badges/69337783-c86b-408f-a366-3f6026fddf2e/linked_in_profile)
+- [ServiceNow Certified Implementation Specialist – Data Foundations (CIS-DF)](https://www.credly.com/badges/8c2d7851-32bb-432e-a416-45d6183bff11/linked_in_profile)
+- [ServiceNow Certified Implementation Specialist – IT Service Management (CIS-ITSM)](https://www.credly.com/badges/faabbf7e-b770-46fd-a6fa-45c2d95d29d5/linked_in_profile)
+- [Oracle Cloud Infrastructure 2025 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=932E433E8F6808115D8469709C12D686C165FA5F319D908619F956002C0261E6)
+- [Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=ED38F0B156F67CD7151407B2A8334883DD3C9877A86202DD7A08E9A365286ACA)
 
----
+## Achievements
 
-# 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishwateja2345&show_icons=true&theme=tokyonight" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishwateja2345&theme=tokyonight" height="180" />
-</p>
-
-
-
-
-### ✍️ Dev Quote  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
-
-
-
-## 🐍 Contributions  
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation dark mode" />
-</p>
-
-
-[![](https://visitcount.itsvg.in/api?id=vishwateja2345&icon=0&color=0)](https://visitcount.itsvg.in)
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="footer line"/>
-  <b>🌟 Thanks for stopping by — let's build something amazing! 🌟</b>
-</p>
-
-
+- **Tata Steel AI Hackathon:** ranked #1 in Round 1 in a 10,000+ candidate field with OREON
+- **AUreka Hackathon 2026 (AU Small Finance Bank):** finalist among 1,500 teams with AU Retrieval Agent
+- **Coding profiles:** [LeetCode](https://leetcode.com/vishwateja2345) 480+ solved, [CodeChef](https://www.codechef.com/users/vishwateja2345) 500+ solved, [HackerRank](https://www.hackerrank.com/vishwateja2345) 5-star in Python and Problem Solving
