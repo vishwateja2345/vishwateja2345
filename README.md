@@ -1,14 +1,14 @@
 <h1 align="center">
-Hi <img src="assets/wave.svg" width="38" alt="👋" />, I'm Vishwa Teja
+Hi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋" /> I'm Vishwa Teja
 </h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+ML+Engineer;Full+Stack+Developer;Cloud+Engineer;AI+Agent+Builder;Always+Learning+New+Things" />
+<img src="assets/typing.svg" alt="AI and ML Engineer, Full Stack Developer, Cloud Engineer, AI Agent Builder, Always Learning New Things" />
 </p>
 
 # 💫 About Me  
 
-<img align="right" src="assets/cat-coding.svg" width="38%" alt="Animated black cat in sunglasses, coding" />
+<img align="right" src="assets/cat-coding.svg" width="31%" alt="Animated black cat in sunglasses, coding" />
 
 - 🤖 **AI & ML Enthusiast**  
 - ☁️ **Cloud & DevOps Explorer**  
@@ -17,6 +17,7 @@ Hi <img src="assets/wave.svg" width="38" alt="👋" />, I'm Vishwa Teja
 - 👯 Open to collab on *Generative AI & Cloud-native projects*
 - 🌐 Check out my portfolio: https://www.vishwateja.online/
 
+<br clear="right" />
 
 ## 💻 Languages and Tools  
 
