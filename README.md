@@ -10,60 +10,41 @@ Hi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋" /> I'm Vis
 
 <img align="right" src="assets/cat-coding.svg" width="31%" alt="Animated black cat in sunglasses, coding" />
 
-I like building AI agents, and the backends that keep them running.
+Software engineer from Hyderabad, India, focused on **AI agents** and **backend systems**.
 
-- 🏦 Built an agent with my team that answers banking questions in **13 languages**: [try it](https://auraznt.duckdns.org/)
-- 🦀 Wrote my own **time-series database in Rust**: [Metronome](https://github.com/vishwateja2345/Metronome)
-- 🔌 Right now: connecting AI agents to real tools with **MCP** and **A2A**
-- 👯 Up for teaming up on **AI agents, backend or cloud** projects
-- 🌐 See more of my work: **[vishwateja.online](https://www.vishwateja.online/)**
+- 🤖 **AI:** agents, RAG, multi-agent workflows, MCP and A2A
+- ⚙️ **Backend:** APIs, databases and distributed systems in Python, Java, Rust and Go
+- 💻 **Frontend:** React and TypeScript
+- ☁️ **Cloud:** AWS, Azure and OCI, with Docker and CI/CD
+- 🌐 **Portfolio:** [vishwateja.online](https://www.vishwateja.online/)
 
 <br clear="right" />
 
 ## 💻 Languages and Tools  
 
-### 🤖 AI / ML  
-![AI/ML](assets/tools-ai-ml.svg)  
-
-### 🌐 Frontend  
-![Frontend](assets/tools-frontend.svg)  
-
-### ⚙️ Backend  
-![Backend](assets/tools-backend.svg)  
-
-### 🗄️ Database  
-![Database](assets/tools-database.svg)  
-
-### ☁️ Cloud & DevOps  
-![DevOps](assets/tools-devops.svg)  
-
-### 🎨 Design & Tools  
-![Design](assets/tools-tools.svg)  
-
----
+<p align="center">
+  <a href="https://www.vishwateja.online/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/keyboard-mobile.svg" />
+      <img src="assets/keyboard.svg" width="100%" alt="Keyboard whose keys are the languages and tools I use" />
+    </picture>
+  </a>
+</p>
 
 ## 🚀 Coding Profiles  
 
 <p align="center">
-  <a href="https://leetcode.com/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-  </a>
-  <a href="https://www.codechef.com/users/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-%235B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
-  <a href="https://www.hackerrank.com/vishwateja2345" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-  </a>
-  <a href="https://auth.geeksforgeeks.org/user/vishwateja2345/profile" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-%2300C853?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-  </a>
+  <a href="https://leetcode.com/vishwateja2345"><img src="assets/link-leetcode.svg" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/vishwateja2345"><img src="assets/link-codechef.svg" alt="CodeChef" /></a>
+  <a href="https://www.hackerrank.com/vishwateja2345"><img src="assets/link-hackerrank.svg" alt="HackerRank" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/vishwateja2345/profile"><img src="assets/link-geeksforgeeks.svg" alt="GeeksforGeeks" /></a>
 </p>
 
 ## 🌐 Connect With Me  
+
 <p align="center">
-  <a href="https://linkedin.com/in/vishwateja2345">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white">
-  </a>
+  <a href="https://linkedin.com/in/vishwateja2345"><img src="assets/link-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://www.vishwateja.online/"><img src="assets/link-portfolio.svg" alt="Portfolio" /></a>
 </p>
 
 ## 🏅 Certifications  
@@ -80,16 +61,13 @@ I like building AI agents, and the backends that keep them running.
 ---
 
 # 📊 GitHub Stats  
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishwateja2345&theme=tokyonight" height="180" />
-  <img src="https://streak-stats.demolab.com/?user=vishwateja2345&theme=tokyonight" height="180" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishwateja2345&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats.svg" width="100%" alt="My contributions, streaks and stars, with my past year of contributions drawn as a city skyline" />
 </p>
 
 ### ✍️ Dev Quote  
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)  
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)  
 
 
 
