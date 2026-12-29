@@ -19,6 +19,15 @@ I'm a software engineer based in Hyderabad, India. I build AI agents and the bac
 
 <br clear="right" />
 
+## 🛠️ Projects  
+
+<p align="center">
+  <a href="https://auraznt.duckdns.org/"><img src="assets/project-au-retrieval-agent.webp" width="49%" alt="AU Retrieval Agent: banking answers with sources" /></a>
+  <a href="https://github.com/vishwateja2345/Metronome"><img src="assets/project-metronome.webp" width="49%" alt="Metronome: time-series database in Rust" /></a>
+  <a href="https://github.com/vishwateja2345/LaunchDarkly-inspired-Feature-Control-App"><img src="assets/project-flagdeck.webp" width="49%" alt="FlagDeck: feature flags and gradual rollouts" /></a>
+  <a href="https://github.com/vishwateja2345/GraphQuery"><img src="assets/project-graphlens.webp" width="49%" alt="Graph Lens: turn questions into graphs" /></a>
+</p>
+
 ## 💻 Languages and Tools  
 
 <p align="center">
@@ -62,7 +71,10 @@ I'm a software engineer based in Hyderabad, India. I build AI agents and the bac
 # 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats.svg?v=2" width="100%" alt="My contributions, streaks and stars, with my past year of contributions drawn as a city skyline" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/vishwateja2345/vishwateja2345/output/stats.svg?v=2" width="100%" alt="My contributions, streaks and stars, with my past year of contributions drawn as a city skyline" />
+  </picture>
 </p>
 
 ### ✍️ Dev Quote  
