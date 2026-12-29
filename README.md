@@ -10,13 +10,12 @@ Hi <img src="assets/wave.svg" width="38" align="absmiddle" alt="👋" /> I'm Vis
 
 <img align="right" src="assets/cat-coding.svg" width="31%" alt="Animated black cat in sunglasses, coding" />
 
-Software engineer from Hyderabad, India, focused on **AI agents** and **backend systems**.
+I'm a software engineer based in Hyderabad, India. I build AI agents and the backend systems behind them, and I care about software that is fast, reliable and correct.
 
-- 🤖 **AI:** agents, RAG, multi-agent workflows, MCP and A2A
-- ⚙️ **Backend:** APIs, databases and distributed systems in Python, Java, Rust and Go
-- 💻 **Frontend:** React and TypeScript
-- ☁️ **Cloud:** AWS, Azure and OCI, with Docker and CI/CD
-- 🌐 **Portfolio:** [vishwateja.online](https://www.vishwateja.online/)
+- 🔭 Currently working on AI agents for enterprise systems
+- 🧠 Interested in databases, distributed systems and making AI answers trustworthy
+- 🤝 Open to collaborating on AI and backend projects
+- 🌐 Portfolio: [vishwateja.online](https://www.vishwateja.online/)
 
 <br clear="right" />
 
