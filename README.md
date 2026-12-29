@@ -1,5 +1,5 @@
 <h1 align="center">
-Hi 👋, I'm Vishwa Teja
+Hi <img src="assets/wave.svg" width="38" alt="👋" />, I'm Vishwa Teja
 </h1>
 
 <p align="center">
@@ -7,6 +7,8 @@ Hi 👋, I'm Vishwa Teja
 </p>
 
 # 💫 About Me  
+
+<img align="right" src="assets/cat-coding.svg" width="38%" alt="Animated black cat in sunglasses, coding" />
 
 - 🤖 **AI & ML Enthusiast**  
 - ☁️ **Cloud & DevOps Explorer**  
@@ -19,22 +21,22 @@ Hi 👋, I'm Vishwa Teja
 ## 💻 Languages and Tools  
 
 ### 🤖 AI / ML  
-[![AI/ML](https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,pandas,numpy)](https://skillicons.dev)  
+![AI/ML](assets/tools-ai-ml.svg)  
 
 ### 🌐 Frontend  
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind,bootstrap,next)](https://skillicons.dev)  
+![Frontend](assets/tools-frontend.svg)  
 
 ### ⚙️ Backend  
-[![Backend](https://skillicons.dev/icons?i=java,spring,rust,go,nodejs,express,fastapi,django,kafka)](https://skillicons.dev)  
+![Backend](assets/tools-backend.svg)  
 
 ### 🗄️ Database  
-[![Database](https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,redis)](https://skillicons.dev)  
+![Database](assets/tools-database.svg)  
 
 ### ☁️ Cloud & DevOps  
-[![DevOps](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,git,github,linux)](https://skillicons.dev)  
+![DevOps](assets/tools-devops.svg)  
 
 ### 🎨 Design & Tools  
-[![Design](https://skillicons.dev/icons?i=postman,vscode,ubuntu,windows)](https://skillicons.dev)  
+![Design](assets/tools-tools.svg)  
 
 ---
 
